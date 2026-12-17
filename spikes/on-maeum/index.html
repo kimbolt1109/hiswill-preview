@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta name="robots" content="noindex" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>히즈윌 | 온 마음</title>
+    <script type="module" crossorigin src="/hiswill-preview/assets/on-maeum-D-NO1Dpa.js"></script>
+    <link rel="modulepreload" crossorigin href="/hiswill-preview/assets/fonts-xqtMfOYU.js">
+    <link rel="stylesheet" crossorigin href="/hiswill-preview/assets/fonts-DvTNBNks.css">
+    <link rel="stylesheet" crossorigin href="/hiswill-preview/assets/on-maeum-BkqeW1Sp.css">
+    <link rel="stylesheet" crossorigin href="/hiswill-preview/assets/brand-BjeiawkE.css">
+  </head>
+  <body>
+    <div id="scroll" class="scroll">
+      <div class="stage" id="stage">
+        <canvas class="photo" aria-hidden="true"></canvas>
+        <canvas class="lettering" aria-hidden="true"></canvas>
+        <div class="overlay">
+          <div class="veil" id="veil" aria-hidden="true"></div>
+          <div class="headline-block">
+            <p class="studio">히즈윌 셀러브레이션 스튜디오</p>
+            <h1 class="headline">누구에게<br />마음을 전할까요?</h1>
+            <p class="tagline">Every Moment with You</p>
+          </div>
+          <fieldset class="chips" id="chips">
+            <legend class="chips-legend">누구에게 드릴까요?</legend>
+            <input type="radio" name="who" id="chip-onMaeum" value="onMaeum" checked />
+            <label for="chip-onMaeum">온 마음</label>
+            <input type="radio" name="who" id="chip-mother" value="mother" />
+            <label for="chip-mother">어머님</label>
+            <input type="radio" name="who" id="chip-father" value="father" />
+            <label for="chip-father">아버님</label>
+            <input type="radio" name="who" id="chip-team" value="team" />
+            <label for="chip-team">우리 팀</label>
+          </fieldset>
+          <p class="chip-caption" id="chip-caption" aria-live="polite">
+            한 송이씩 손으로 짜 올리는 버터크림 케이크
+          </p>
+          <div class="fullcaption" id="fullcaption">
+            <p class="fullcaption-title" id="fullcaption-title">그날의 케이크</p>
+            <p class="fullcaption-small" id="fullcaption-small">주문 제작, 최소 3일 전 예약</p>
+          </div>
+          <div class="cue-veil" id="cue-veil" aria-hidden="true"></div>
+          <div class="cue">
+            <span>아래로</span>
+            <span class="cue-line" aria-hidden="true"></span>
+          </div>
+        </div>
+        <section class="slip" id="slip" aria-labelledby="slip-title" inert>
+          <div class="slip-inner">
+            <h2 class="slip-title" id="slip-title">주문서</h2>
+            <div class="slip-left">
+              <div class="slip-field">
+                <label for="slip-recipient">받으시는 분</label>
+                <input id="slip-recipient" type="text" autocomplete="off" />
+              </div>
+              <div class="slip-field">
+                <label for="slip-event">행사</label>
+                <input id="slip-event" type="text" list="slip-events" autocomplete="off" />
+                <datalist id="slip-events">
+                  <option value="생신"></option>
+                  <option value="결혼기념일"></option>
+                  <option value="창립기념"></option>
+                  <option value="퇴임식"></option>
+                  <option value="승진 축하"></option>
+                </datalist>
+              </div>
+              <div class="slip-field">
+                <label for="slip-date">희망일</label>
+                <input id="slip-date" type="date" />
+              </div>
+              <div class="slip-field slip-field-size">
+                <span id="slip-size-label" class="slip-label">크기</span>
+                <div class="slip-sizes" role="radiogroup" aria-labelledby="slip-size-label">
+                  <input type="radio" name="size" id="slip-size-1" value="1단" />
+                  <label for="slip-size-1">1단</label>
+                  <input type="radio" name="size" id="slip-size-high1" value="높은 1단" />
+                  <label for="slip-size-high1">높은 1단</label>
+                  <input type="radio" name="size" id="slip-size-2" value="2단" checked />
+                  <label for="slip-size-2">2단</label>
+                  <input type="radio" name="size" id="slip-size-3" value="3단" />
+                  <label for="slip-size-3">3단</label>
+                </div>
+              </div>
+            </div>
+            <div class="slip-right">
+              <pre id="slip-preview" class="slip-preview" aria-live="polite"></pre>
+              <div class="slip-actions">
+                <button type="button" id="slip-copy">주문서 복사하기</button>
+                <a
+                  id="slip-kakao"
+                  href="http://pf.kakao.com/_rtLxgs/chat"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >카카오톡에서 상담하기</a
+                >
+              </div>
+              <p id="slip-status" class="slip-status" aria-live="polite"></p>
+              <a href="/order" class="slip-full">전체 주문서 만들기</a>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+  </body>
+</html>
