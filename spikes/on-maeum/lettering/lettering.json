@@ -1,0 +1,51 @@
+{
+  "wordTexture": {
+    "width": 1532,
+    "height": 838,
+    "box": {
+      "x": -29.805,
+      "y": -30.243,
+      "width": 1059.903,
+      "height": 579.764
+    }
+  },
+  "ringTexture": {
+    "width": 1024,
+    "height": 1024,
+    "box": {
+      "x": 5,
+      "y": 10,
+      "width": 320,
+      "height": 320
+    }
+  },
+  "wordMap": {
+    "width": 766,
+    "height": 419
+  },
+  "ringMap": {
+    "width": 512,
+    "height": 512
+  },
+  "map": {
+    "distanceMax": 40.0,
+    "noOwner": 15,
+    "headRadius": 20,
+    "headOvershoot": 32
+  },
+  "phrases": {
+    "onMaeum": {
+      "strokeLengths": [764.65, 34.0, 216.0, 252.46, 659.86, 368.0, 62.0, 453.99, 196.0, 580.84]
+    },
+    "mother": {
+      "strokeLengths": [764.65, 46.0, 390.0, 615.86, 46.0, 390.0, 243.46, 250.0, 580.84]
+    },
+    "father": {
+      "strokeLengths": [764.65, 390.0, 56.0, 494.43, 128.0, 48.0, 390.0, 243.46, 250.0, 580.84]
+    },
+    "team": {
+      "strokeLengths": [764.65, 226.0, 126.0, 561.86, 394.0, 106.0, 100.0, 258.46, 250.0, 580.84]
+    }
+  },
+  "ringStrokeLength": 764.65
+}

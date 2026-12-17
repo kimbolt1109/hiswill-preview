@@ -5,21 +5,31 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>히즈윌 | 온 마음</title>
-    <script type="module" crossorigin src="/hiswill-preview/assets/on-maeum-D-NO1Dpa.js"></script>
+    <script type="module" crossorigin src="/hiswill-preview/assets/on-maeum-bLTS2j7o.js"></script>
     <link rel="modulepreload" crossorigin href="/hiswill-preview/assets/fonts-xqtMfOYU.js">
+    <link rel="modulepreload" crossorigin href="/hiswill-preview/assets/preload-helper-BD5UfDwO.js">
     <link rel="stylesheet" crossorigin href="/hiswill-preview/assets/fonts-DvTNBNks.css">
-    <link rel="stylesheet" crossorigin href="/hiswill-preview/assets/on-maeum-BkqeW1Sp.css">
+    <link rel="stylesheet" crossorigin href="/hiswill-preview/assets/on-maeum-BChEuJ3-.css">
     <link rel="stylesheet" crossorigin href="/hiswill-preview/assets/brand-BjeiawkE.css">
   </head>
   <body>
+    <p class="studio">히즈윌 셀러브레이션 스튜디오</p>
     <div id="scroll" class="scroll">
       <div class="stage" id="stage">
+        <img
+          class="hero-first"
+          src="/hiswill-preview/spikes/assets/hero-cake.jpg"
+          alt="하늘색 3단 케이크와 분홍 버터크림 장미 왕관"
+          decoding="async"
+          fetchpriority="high"
+          width="1182"
+          height="1474"
+        />
         <canvas class="photo" aria-hidden="true"></canvas>
         <canvas class="lettering" aria-hidden="true"></canvas>
         <div class="overlay">
           <div class="veil" id="veil" aria-hidden="true"></div>
           <div class="headline-block">
-            <p class="studio">히즈윌 셀러브레이션 스튜디오</p>
             <h1 class="headline">누구에게<br />마음을 전할까요?</h1>
             <p class="tagline">Every Moment with You</p>
           </div>
@@ -41,7 +51,6 @@
             <p class="fullcaption-title" id="fullcaption-title">그날의 케이크</p>
             <p class="fullcaption-small" id="fullcaption-small">주문 제작, 최소 3일 전 예약</p>
           </div>
-          <div class="cue-veil" id="cue-veil" aria-hidden="true"></div>
           <div class="cue">
             <span>아래로</span>
             <span class="cue-line" aria-hidden="true"></span>
@@ -50,14 +59,21 @@
         <section class="slip" id="slip" aria-labelledby="slip-title" inert>
           <div class="slip-inner">
             <h2 class="slip-title" id="slip-title">주문서</h2>
-            <div class="slip-left">
+            <p class="slip-subtitle">이 내용 그대로 카카오톡에 붙여 넣으시면 됩니다.</p>
+            <div class="slip-fields">
               <div class="slip-field">
                 <label for="slip-recipient">받으시는 분</label>
-                <input id="slip-recipient" type="text" autocomplete="off" />
+                <input id="slip-recipient" type="text" placeholder="어머님" autocomplete="off" />
               </div>
               <div class="slip-field">
                 <label for="slip-event">행사</label>
-                <input id="slip-event" type="text" list="slip-events" autocomplete="off" />
+                <input
+                  id="slip-event"
+                  type="text"
+                  list="slip-events"
+                  placeholder="생신"
+                  autocomplete="off"
+                />
                 <datalist id="slip-events">
                   <option value="생신"></option>
                   <option value="결혼기념일"></option>
@@ -66,9 +82,14 @@
                   <option value="승진 축하"></option>
                 </datalist>
               </div>
-              <div class="slip-field">
+              <div class="slip-field slip-field-date">
                 <label for="slip-date">희망일</label>
-                <input id="slip-date" type="date" />
+                <div class="slip-date-wrap">
+                  <input id="slip-date" type="date" />
+                  <span class="slip-date-text is-empty" id="slip-date-text" aria-hidden="true"
+                    >날짜를 골라 주세요</span
+                  >
+                </div>
               </div>
               <div class="slip-field slip-field-size">
                 <span id="slip-size-label" class="slip-label">크기</span>
@@ -84,21 +105,25 @@
                 </div>
               </div>
             </div>
-            <div class="slip-right">
-              <pre id="slip-preview" class="slip-preview" aria-live="polite"></pre>
-              <div class="slip-actions">
-                <button type="button" id="slip-copy">주문서 복사하기</button>
-                <a
-                  id="slip-kakao"
-                  href="http://pf.kakao.com/_rtLxgs/chat"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  >카카오톡에서 상담하기</a
-                >
-              </div>
-              <p id="slip-status" class="slip-status" aria-live="polite"></p>
-              <a href="/order" class="slip-full">전체 주문서 만들기</a>
+            <p class="slip-message-label" id="slip-message-label">보낼 메시지</p>
+            <pre
+              id="slip-preview"
+              class="slip-preview"
+              aria-live="polite"
+              aria-labelledby="slip-message-label"
+            ></pre>
+            <div class="slip-actions">
+              <button type="button" id="slip-copy">주문서 복사하기</button>
+              <a
+                id="slip-kakao"
+                href="http://pf.kakao.com/_rtLxgs/chat"
+                target="_blank"
+                rel="noopener noreferrer"
+                >카카오톡에서 상담하기</a
+              >
             </div>
+            <p id="slip-status" class="slip-status" aria-live="polite"></p>
+            <a href="/order" class="slip-full">전체 주문서 만들기</a>
           </div>
         </section>
       </div>

@@ -6,20 +6,26 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="robots" content="noindex" />
     <title>장미를 짜다</title>
-    <script type="module" crossorigin src="/hiswill-preview/assets/pipe-the-rose-CvAkJ2L4.js"></script>
+    <script type="module" crossorigin src="/hiswill-preview/assets/pipe-the-rose-D5aM3zIV.js"></script>
     <link rel="modulepreload" crossorigin href="/hiswill-preview/assets/fonts-xqtMfOYU.js">
+    <link rel="modulepreload" crossorigin href="/hiswill-preview/assets/preload-helper-BD5UfDwO.js">
     <link rel="stylesheet" crossorigin href="/hiswill-preview/assets/fonts-DvTNBNks.css">
-    <link rel="stylesheet" crossorigin href="/hiswill-preview/assets/pipe-the-rose-Du3oyPYo.css">
+    <link rel="stylesheet" crossorigin href="/hiswill-preview/assets/pipe-the-rose-ahVnX-TJ.css">
     <link rel="stylesheet" crossorigin href="/hiswill-preview/assets/brand-BjeiawkE.css">
   </head>
   <body>
     <div class="scroll">
-      <div class="stage">
+      <div
+        class="stage"
+        tabindex="0"
+        role="group"
+        aria-label="버터크림 장미. 다 짠 뒤에는 좌우 화살표 키로 돌릴 수 있습니다."
+      >
         <canvas id="rose-canvas" aria-hidden="true"></canvas>
         <div class="words-open">
-          <p class="words-eyebrow">히즈윌 셀러브레이션 스튜디오</p>
           <h1>스크롤해서<br />장미를 짜 보세요</h1>
           <p class="words-sub">손가락이 꽃받침을 돌립니다.</p>
+          <p class="words-studio">히즈윌 셀러브레이션 스튜디오</p>
         </div>
         <div class="words-close">
           <h2>한 송이씩, 손으로</h2>
@@ -27,32 +33,51 @@
             <span class="sentence">히즈윌의 버터크림 꽃은 <br />꽃잎까지 전부 손으로 짭니다.</span>
             <span class="sentence">한 송이씩 짜 올려 <br />같은 모양이 하나도 없습니다.</span>
           </p>
-          <div class="pills" role="radiogroup" aria-label="장미 모양">
-            <label class="pill"
-              ><input type="radio" name="rose-shape" value="closed" /><span
-                >오므린 장미</span
-              ></label
-            >
-            <label class="pill"
-              ><input type="radio" name="rose-shape" value="open" checked /><span
-                >활짝 핀 장미</span
-              ></label
-            >
+          <div class="pill-groups">
+            <div class="pills" role="radiogroup" aria-label="장미 모양">
+              <label class="pill"
+                ><input type="radio" name="rose-shape" value="closed" /><span
+                  >오므린 장미</span
+                ></label
+              >
+              <label class="pill"
+                ><input type="radio" name="rose-shape" value="open" checked /><span
+                  >활짝 핀 장미</span
+                ></label
+              >
+            </div>
+            <div class="pills" role="radiogroup" aria-label="버터크림 색">
+              <label class="pill"
+                ><input type="radio" name="rose-color" value="pink" checked /><span
+                  >분홍</span
+                ></label
+              >
+              <label class="pill"
+                ><input type="radio" name="rose-color" value="apricot" /><span>살구</span></label
+              >
+              <label class="pill"
+                ><input type="radio" name="rose-color" value="ivory" /><span>아이보리</span></label
+              >
+              <label class="pill"
+                ><input type="radio" name="rose-color" value="sky" /><span>하늘</span></label
+              >
+            </div>
           </div>
         </div>
-        <div class="counter" aria-hidden="true"></div>
-        <div class="row-line" aria-hidden="true"></div>
+        <div class="stage-line" aria-hidden="true">
+          <span class="stage-name"></span><span class="stage-count"></span
+          ><span class="stage-rule"></span>
+        </div>
       </div>
     </div>
     <section class="after">
       <div class="after-inner">
         <p class="after-note">실제 작업 사진</p>
-        <a class="after-cta" href="/order">주문서 만들기</a>
         <div class="after-photos">
           <img
             src="/hiswill-preview/media/studio/p-222744278607-04-1600.webp"
             srcset="/hiswill-preview/media/studio/p-222744278607-04-640.webp 640w, /hiswill-preview/media/studio/p-222744278607-04-1080.webp 1080w, /hiswill-preview/media/studio/p-222744278607-04-1600.webp 1600w"
-            sizes="(min-width: 1088px) 404px, (min-width: 800px) calc((100vw - 280px) / 2), calc(100vw - 48px)"
+            sizes="(min-width: 1088px) 512px, (min-width: 800px) calc((100vw - 64px) / 2), calc(100vw - 48px)"
             width="1600"
             height="2133"
             alt="버터크림 꽃을 짜는 손"
@@ -68,6 +93,7 @@
             decoding="async"
           />
         </div>
+        <a class="after-cta" href="/order">주문서 만들기</a>
       </div>
     </section>
   </body>
